@@ -70,7 +70,7 @@ dotnet run --project InfoTrack.SearchRanking.csproj
 1. **Access the Application**
    
 Open your browser and navigate to:
-- **Web Application**: `https://localhost:5001` or `http://localhost:5000`
+- **Web Application**: `http://localhost:3000`
 - **API Health Check**: `https://localhost:5001/api/search/health`
 
 ### Configuration
