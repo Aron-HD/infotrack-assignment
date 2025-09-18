@@ -41,6 +41,24 @@
             </button>
         </form>
 
+        <!-- Quick presets -->
+        <div class="mt-6 pt-6 border-t border-gray-200">
+            <h3 class="text-sm font-medium text-gray-700 mb-3">Quick Presets</h3>
+            <div class="space-y-2">
+                <button @click="loadPreset('land registry searches', 'https://www.infotrack.co.uk')"
+                    class="w-full text-left px-3 py-2 text-sm bg-gray-50 hover:bg-gray-100 rounded-md transition-colors"
+                    :disabled="loading">
+                    <div class="font-medium">Land Registry Searches</div>
+                    <div class="text-gray-500">InfoTrack UK</div>
+                </button>
+                <button @click="loadPreset('land registry searches', 'https://www.gov.uk')"
+                    class="w-full text-left px-3 py-2 text-sm bg-gray-50 hover:bg-gray-100 rounded-md transition-colors"
+                    :disabled="loading">
+                    <div class="font-medium">Land Registry Searches</div>
+                    <div class="text-gray-500">InfoTrack UK</div>
+                </button>
+            </div>
+        </div>
     </div>
 </template>
 
@@ -60,10 +78,6 @@ const form = ref({
     searchPhrase: '',
     targetUrl: ''
 })
-
-const fingerprint = ref<any>({})
-const showFullFingerprint = ref(true)
-
 
 const isFormValid = computed(() => {
     return form.value.searchPhrase.trim().length > 0 &&

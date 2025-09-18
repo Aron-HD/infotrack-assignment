@@ -66,8 +66,6 @@ const loadingHistory = ref(false)
 const currentResult = ref<SearchResultType | null>(null)
 const searchHistory = ref<SearchHistory[]>([])
 
-const extractingCookies = ref(false)
-
 const windowSessionStorage = ref(window.sessionStorage)
 
 console.log(windowSessionStorage.value)

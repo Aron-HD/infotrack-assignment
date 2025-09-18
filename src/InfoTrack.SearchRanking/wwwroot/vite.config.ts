@@ -9,6 +9,12 @@ export default defineConfig(({ command, mode }) => {
   return {
     plugins: [vue()],
     
+    resolve: {
+      alias: {
+        '@': resolve(__dirname, './src'),
+      },
+    },
+    
     // Define global constants (optional)
     define: {
       __APP_VERSION__: JSON.stringify(process.env.npm_package_version || '1.0.0'),
